@@ -1,0 +1,84 @@
+{
+  "semillero": "Semillero de Tecnología, Innovación y Robótica Educativa",
+  "tutor": {
+    "nombre": "Lucia Bustamante Meza",
+    "tipo_vinculacion": "Docente de Tiempo Completo",
+    "categoria": "Titular",
+    "correo": "lbustamante@unimagdalena.edu.co",
+    "facultad": "Facultad de Ciencias de la Educación",
+    "programa_academico": "Licenciatura en Tecnología",
+    "fecha_inicio_vinculacion": "2010-07-23"
+  },
+
+  "grupo_investigacion": {
+    "nombre": "Grupo de Investigación en Informática Educativa - GINFED",
+    "director": "Lucia Bustamante Meza",
+    "categoria_minciencias": "Asociado"
+  },
+
+  "lineas_investigacion": [
+    "Educación, desarrollo humano e inclusión",
+    "Tecnología educativa e innovación"
+  ],
+
+  "servicios": {
+    "descripcion": "Talleres gratuitos en instituciones educativas durante 2025-II, los martes en jornadas de 8:00 a.m. a 12:00 m. o de 2:00 p.m. a 6:00 p.m.",
+    "talleres": [
+      {
+        "nombre": "Programación y robótica educativa con Cubetto",
+        "requerimientos": [
+          "10 kits disponibles",
+          "Cada kit requiere 6 baterías AA aportadas por la institución",
+          "Espacio amplio sin mobiliario y buena ventilación"
+        ]
+      },
+      {
+        "nombre": "Programación con Scratch Jr.",
+        "requerimientos": [
+          "La institución debe contar con tabletas"
+        ]
+      },
+      {
+        "nombre": "Programación con Scratch",
+        "requerimientos": [
+          "La institución debe contar con sala informática"
+        ]
+      }
+    ]
+  },
+
+  "galeria": [
+    "https://github.com/Hamm0nt/imagenes/blob/main/evidencia.jpg?raw=true",
+    "https://github.com/Hamm0nt/imagenes/blob/main/evidencia2.jpg?raw=true",
+    "https://github.com/Hamm0nt/imagenes/blob/main/evidencia4.jpg?raw=true"
+  ],
+
+  "participantes": [
+    "VICTOR MANUEL RODRIGUEZ TORRES - Ingeniería Electrónica",
+    "CARLOS MARIO MARTINEZ MEZA - Licenciatura en Tecnología",
+    "BALDUINO MARIA DE LOS SANTOS PEÑALOZA - Licenciatura en Tecnología",
+    "MERY SEBASTIAN ARIZA CAMPO - Licenciatura en Tecnología",
+    "LUNA ALEJANDRA DAZA LINERO - Licenciatura en Tecnología",
+    "EDUTH JOSE MODO VARGAS - Licenciatura en Tecnología",
+    "JENIFER ANDREA FUEMAYOR DIAZ - Licenciatura en Tecnología",
+    "SANDY ESTHER RANGEL MARTINEZ - Licenciatura en Tecnología",
+    "JUAN DAVID GOMEZ PAYARES - Licenciatura en Tecnología",
+    "EMERSON DAVID GARCIA TORRES - Licenciatura en Tecnología",
+    "YOHELDIZ KARINA PALMARU EPIAY - Licenciatura en Tecnología",
+    "ANA BARBARA CAMACHO PEÑALOZA - Licenciatura en Tecnología",
+    "FRANK DAVID MARQUEZ BLANCO - Licenciatura en Tecnología"
+  ],
+
+  "documentos": [
+    {
+      "nombre": "Conformación e Institucionalización de Semilleros CIFCE 2025-II",
+      "link": "https://universidadmag-my.sharepoint.com/:w:/g/personal/jdcervantesc_unimagdalena_edu_co/ESBQJo7hf1NOqq758j5SwgoBQzf47J-VSEuU0TgtzQk_mA?e=b8PMJI"
+    },
+    {
+      "nombre": "Formato de Inscripción de Semillero - Vicerrectoría de Investigación 2025-II",
+      "link": "https://universidadmag-my.sharepoint.com/:w:/g/personal/jdcervantesc_unimagdalena_edu_co/EcKWADjFQcJMlebEGpGlCgcBHmPyzPf-TKbC-DI1QR-rLA?e=Qlk439"
+    }
+  ],
+
+  "footer": "Universidad del Magdalena - GINFED | Realizado por Juan Cervantes. Todos los derechos reservados."
+}
