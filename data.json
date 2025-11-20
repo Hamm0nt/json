@@ -22,7 +22,7 @@
   ],
 
   "servicios": {
-    "descripcion": "Talleres gratuitos en instituciones educativas durante 2025-II, los martes en jornadas de 8:00 a.m. a 12:00 m. o de 2:00 p.m. a 6:00 p.m.",
+    "descripcion": "El semillero de Tecnología, Innovación y Robótica Educativa adscrito al grupo de Investigación en Informática Educativa - GINFED, tiene la disposición para realizar talleres de forma gratuita en las instituciones educativas para el periodo 2025-II los martes de 8 a 12 o por las tardes de 2 a 6 p.m. Los talleres que desarrollamos son:",
     "talleres": [
       {
         "nombre": "Programación y robótica educativa con Cubetto",
